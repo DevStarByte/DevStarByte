@@ -12,7 +12,7 @@
 
 I use arch btw
 
-- 🔭 I'm currently working on **Arch linux**
+- 🔭 I'm currently working on **ByteForge**
 
 ## Featured Projects
 
