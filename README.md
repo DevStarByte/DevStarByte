@@ -19,6 +19,9 @@ I use arch btw
 <p align="center">
   <a href="https://github.com/DevStarByte/ByteForge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=DevStarByte&repo=ByteForge&theme=tokyonight&hide_border=true" alt="ByteForge" /></a>
 </p>
+<p align="center">
+  <a href="https://github.com/DevStarByte/ByteNOVA"><img src="https://github-readme-stats.vercel.app/api/pin/?username=DevStarByte&repo=ByteNOVA&theme=tokyonight&hide_border=true" alt="ByteNOVA" /></a>
+</p>
 
 ## Tech Stack
 
